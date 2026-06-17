@@ -1,0 +1,2 @@
+fastapi[standard]>=00136.1
+sqlmodel>=0.038
